@@ -1,0 +1,1 @@
+Introduzimos uma leve apresentação de como funciona o javascript e para que serve, onde podemos realizar inúmeras funções, e "brincar com os comportamentos" do site. Também falamos do AJAX e JQUERY.
