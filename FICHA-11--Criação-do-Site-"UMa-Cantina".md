@@ -1,0 +1,1 @@
+Com os conhecimentos dados nas fichas anterior, foi nos proposto criar o site da "UMa Cantina", onde o desafio é ser o mais aproximadamente parecido e com comportamentos iguais ao site. 
