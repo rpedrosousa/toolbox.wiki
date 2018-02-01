@@ -1,0 +1,1 @@
+Com esta ficha treinamos os conhecimentos adquiridos na ficha anterior com as propriedades da flexbox.
