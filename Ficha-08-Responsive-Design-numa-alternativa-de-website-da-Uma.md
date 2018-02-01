@@ -1,0 +1,1 @@
+Foi proposto uma alternativa do website da uma num layout que o professor sugeriu. Com os conhecimentos base dados de html e css, temos que criar o layout com as tecnicas que aprendemos.
