@@ -1,0 +1,1 @@
+Experimenta-mos o sistema de grelhas q o bootstrap oferece, que possa se confundir com o esquema de grids, onde este é composto por flexbox's.
