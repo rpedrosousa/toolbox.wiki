@@ -1,0 +1,1 @@
+Nesta ficha introduzimos uma das bibliotecas de CSS mais conhecidas mundialmente, o Bootstrap v4. Com isto, podemos realizar seja tabelas, formatação de imagens, formatação de texto etc, de forma muito mais rápido sem gastar muitas linhas de código. Onde realizamos um exercício de livraria
