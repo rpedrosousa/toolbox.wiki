@@ -1,0 +1,1 @@
+Foi nos Introduzido ao NodeJS, que permite à criação de servidores locais de JavaScript, podendo executar scripts tal como se estivessem no servidor. Apos isto, fomos introduzido uma plataforma online chamada "GITHUB" que é uma aplicação de controlo e distribuição de código. Assim podemos trabalhar em qualquer computador e atualizar sempre o nosso codigo com esta aplicação.
