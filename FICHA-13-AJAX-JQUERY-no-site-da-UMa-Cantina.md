@@ -1,0 +1,1 @@
+Pomos à prova a aprendizagem de javascript no site da cantina, fazendo que extrair-se os dados dos produtos para um ficheiro Json, onde depois irá ser enviado para um servidor local, que neste caso é o NODE.
