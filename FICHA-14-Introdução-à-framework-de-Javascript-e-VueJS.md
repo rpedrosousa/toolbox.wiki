@@ -1,0 +1,1 @@
+Vemos alguns exemplos de comparações de código usando Jquery e VueJS. De inicio parece confuso, mas depois habitua-se. Depois utiliza-se um dos exemplos vistos, na cantina usando VueJS.
